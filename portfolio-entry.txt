@@ -1,0 +1,14 @@
+Current Job Title:
+IT Support Specialist
+
+Portfolio / Work Samples:
+OpenSCAD self-directed portfolio - Wilson Mugabo: [add GitHub, Google Drive, or portfolio link here]
+
+Short Description:
+This portfolio includes original OpenSCAD sample models created as self-directed CAD practice. The samples include a parametric wall bracket, a cable grommet plate, and an electronics enclosure shell. These projects demonstrate basic parametric modeling, dimension control, boolean operations, screw-hole placement, and practical digital asset creation.
+
+Experience Selection:
+OpenSCAD: 0-1 years
+
+Important Note:
+Use this as self-directed portfolio work. Do not present it as professional CAD/AEC employment experience unless you have that background.
